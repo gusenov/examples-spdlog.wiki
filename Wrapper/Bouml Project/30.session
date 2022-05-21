@@ -1,0 +1,14 @@
+window_sizes 1280 699 300 974 581 66
+cleanlooks_style
+diagrams
+  active  classdiagram_ref 134558 // Ordered
+    974 581 100 A1 0 251
+  classdiagram_ref 128030 // AIO
+    120 78 100 Custom 1203 0
+end
+show_stereotypes
+selected classdiagram_ref 134558 // Ordered
+open
+  classview_ref 128030 // Class View
+end
+end

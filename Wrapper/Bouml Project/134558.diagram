@@ -1,0 +1,118 @@
+format 222
+
+classcanvas 128030 class_ref 142366 // ILoggerFactory
+  classdiagramsettings member_max_width 0 end
+  xyz 54 162 2000
+end
+classcanvas 128158 class_ref 142622 // LoggerFactoryProducer
+  classdiagramsettings member_max_width 0 end
+  xyz 24 14 2006
+end
+classcanvas 128414 class_ref 141854 // ILoggingGlobalConfiguration
+  classdiagramsettings member_max_width 0 end
+  xyz 456 11 2006
+end
+classcanvas 128670 class_ref 142110 // ILoggingLocalConfiguration
+  classdiagramsettings member_max_width 0 end
+  xyz 322 352 2006
+end
+classcanvas 128926 class_ref 134558 // LogLevelType
+  classdiagramsettings member_max_width 0 end
+  xyz 898 641 2012
+end
+classcanvas 129182 class_ref 141982 // LogFileName
+  classdiagramsettings member_max_width 0 end
+  xyz 504 209 2012
+end
+classcanvas 129694 class_ref 141726 // LoggerProviderBlueprint
+  classdiagramsettings member_max_width 0 end
+  xyz 1470 292 2018
+end
+classcanvas 130078 class_ref 128030 // ILogger
+  classdiagramsettings member_max_width 0 end
+  xyz 110 582 2018
+end
+classcanvas 130462 class_ref 142494 // ILoggingGlobalConfigurationBuilder
+  classdiagramsettings member_max_width 0 end
+  xyz 630 276 2024
+end
+classcanvas 130974 class_ref 141086 // LoggerProviderType
+  classdiagramsettings member_max_width 0 end
+  xyz 1061 423 2030
+end
+relationcanvas 128286 relation_ref 137118 // <dependency>
+  from ref 128158 z 2007 stereotype "<<instantiate>>" xyz 172 122 3000 to ref 128030
+  no_role_a no_role_b
+  no_multiplicity_a no_multiplicity_b
+end
+relationcanvas 128542 relation_ref 136350 // <dependency>
+  from ref 128030 z 2007 to ref 128414
+  no_role_a no_role_b
+  no_multiplicity_a no_multiplicity_b
+end
+relationcanvas 128798 relation_ref 136478 // <dependency>
+  from ref 128030 z 2007 to ref 128670
+  no_role_a no_role_b
+  no_multiplicity_a no_multiplicity_b
+end
+relationcanvas 129054 relation_ref 136094 // <dependency>
+  from ref 128670 z 2013 to ref 128926
+  no_role_a no_role_b
+  no_multiplicity_a no_multiplicity_b
+end
+relationcanvas 129310 relation_ref 135710 // <dependency>
+  from ref 128414 z 2013 to ref 129182
+  no_role_a no_role_b
+  no_multiplicity_a no_multiplicity_b
+end
+relationcanvas 129438 relation_ref 135966 // <dependency>
+  from ref 128670 z 2013 to ref 129182
+  no_role_a no_role_b
+  no_multiplicity_a no_multiplicity_b
+end
+relationcanvas 129822 relation_ref 135582 // <dependency>
+  from ref 129694 z 2019 to ref 128926
+  no_role_a no_role_b
+  no_multiplicity_a no_multiplicity_b
+end
+relationcanvas 129950 relation_ref 135838 // <dependency>
+  from ref 128414 z 2019 to ref 129694
+  no_role_a no_role_b
+  no_multiplicity_a no_multiplicity_b
+end
+relationcanvas 130206 relation_ref 135198 // <dependency>
+  from ref 130078 z 2019 to ref 128926
+  no_role_a no_role_b
+  no_multiplicity_a no_multiplicity_b
+end
+relationcanvas 130334 relation_ref 136606 // <dependency>
+  from ref 128030 z 2019 stereotype "<<instantiate>>" xyz 189 411 3000 to ref 130078
+  no_role_a no_role_b
+  no_multiplicity_a no_multiplicity_b
+end
+relationcanvas 130590 relation_ref 136734 // <dependency>
+  from ref 130462 z 2025 stereotype "<<instantiate>>" xyz 819 195 3000 to ref 128414
+  no_role_a no_role_b
+  no_multiplicity_a no_multiplicity_b
+end
+relationcanvas 130718 relation_ref 136862 // <dependency>
+  from ref 130462 z 2025 to ref 129182
+  no_role_a no_role_b
+  no_multiplicity_a no_multiplicity_b
+end
+relationcanvas 130846 relation_ref 143774 // <dependency>
+  from ref 130462 z 2025 to ref 128926
+  no_role_a no_role_b
+  no_multiplicity_a no_multiplicity_b
+end
+relationcanvas 131102 relation_ref 135454 // <dependency>
+  from ref 129694 z 2031 to ref 130974
+  no_role_a no_role_b
+  no_multiplicity_a no_multiplicity_b
+end
+relationcanvas 131230 relation_ref 143646 // <dependency>
+  from ref 130462 z 2031 to ref 130974
+  no_role_a no_role_b
+  no_multiplicity_a no_multiplicity_b
+end
+end

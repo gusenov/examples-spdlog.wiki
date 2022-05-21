@@ -1,0 +1,1482 @@
+format 222
+"Bouml Project"
+  revision 5
+  modified_by 30 "abg"
+
+
+  
+  // class settings
+  default_attribute_visibility private default_relation_visibility private default_operation_visibility public
+  
+  classdiagramsettings draw_all_relations yes hide_attributes no hide_operations no hide_getset_operations no hide_ports no show_members_full_definition no show_members_visibility no show_members_stereotype no show_members_context no show_members_multiplicity no show_members_initialization no show_attribute_modifiers no member_max_width 127 show_parameter_dir yes show_parameter_name yes package_name_in_tab no class_drawing_mode natural drawing_language uml show_context_mode no auto_label_position yes show_relation_modifiers no show_relation_visibility no show_infonote no shadow yes gradient none show_stereotype_properties no end
+  
+  classcompositediagramsettings auto_label_position yes draw_all_relations yes shadow yes gradient none end
+  
+  usecasediagramsettings package_name_in_tab no show_context_mode no auto_label_position yes draw_all_relations yes class_drawing_mode actor shadow yes gradient none show_stereotype_properties no end
+  
+  sequencediagramsettings show_full_operations_definition no show_class_of_operation no write_horizontally yes instances_drawing_mode natural drawing_language uml draw_all_relations yes shadow yes gradient none show_stereotype_properties no show_class_context_mode no show_msg_context_mode no end
+  
+  collaborationdiagramsettings show_full_operations_definition no show_class_of_operation no show_hierarchical_rank no write_horizontally yes instances_drawing_mode natural drawing_language uml package_name_in_tab no show_class_pack_context_mode no show_msg_context_mode no draw_all_relations yes shadow yes gradient none show_stereotype_properties no end
+  
+  objectdiagramsettings write_horizontally yes package_name_in_tab no show_class_pack_context_mode no auto_label_position yes draw_all_relations yes shadow yes gradient none show_stereotype_properties no end
+  
+  objectcompositediagramsettings auto_label_position yes draw_all_relations yes shadow yes gradient none end
+  
+  componentdiagramsettings package_name_in_tab no show_context_mode no auto_label_position yes draw_all_relations yes shadow yes gradient none
+   draw_component_as_icon no show_component_req_prov no show_component_rea no show_stereotype_properties no end
+  
+  deploymentdiagramsettings package_name_in_tab no show_context_mode no write_horizontally yes auto_label_position yes draw_all_relations yes shadow yes gradient none
+   draw_component_as_icon no show_component_req_prov no show_component_rea no show_stereotype_properties no end
+  
+  statediagramsettings package_name_in_tab no show_context_mode no auto_label_position yes write_label_horizontally yes show_trans_definition no draw_all_relations yes shadow yes gradient none
+   show_activities yes region_horizontally yes drawing_language uml show_stereotype_properties no end
+  
+  activitydiagramsettings package_name_in_tab no show_context_mode no show_opaque_action_definition no auto_label_position yes write_label_horizontally no draw_all_relations yes shadow yes gradient none
+   show_infonote yes drawing_language uml show_stereotype_properties no end
+  
+  class_color yellow duration_color transparent continuation_color gray note_color blue fragment_color transparent subject_color transparent usecase_color yellow package_color transparent component_color green artifact_color green deploymentnode_color gray state_color yellow stateaction_color transparent activity_color transparent activityregion_color transparent activitypartition_color transparent activityaction_color transparent parameterpin_color white generalization_color black 
+  dpi 72
+  font_size 10
+  diagram_format A4
+
+  image_root_dir ""
+
+
+  mark_for_import
+  
+  classview 128030 "Class View"
+    
+    classdiagramsettings member_max_width 0 end
+    
+    classcompositediagramsettings end
+    
+    collaborationdiagramsettings end
+    
+    objectdiagramsettings end
+    
+    objectcompositediagramsettings end
+    
+    sequencediagramsettings end
+    
+    statediagramsettings
+     end
+    
+    
+    activitydiagramsettings
+     end
+    classdiagram 128030 "AIO"
+      classdiagramsettings hide_attributes no hide_operations no hide_getset_operations no hide_ports no show_members_full_definition yes show_members_visibility yes show_members_stereotype yes show_members_multiplicity yes show_members_initialization yes show_attribute_modifiers yes member_max_width 0 drawing_language uml end
+      size 4096x2048
+    end
+
+    classdiagram 134558 "Ordered"
+      classdiagramsettings hide_attributes no hide_operations no hide_getset_operations no hide_ports no show_members_full_definition yes show_members_visibility yes show_members_stereotype yes show_members_multiplicity yes show_members_initialization yes show_attribute_modifiers yes member_max_width 0 end
+      size A1
+    end
+
+    class 128030 "ILogger"
+      abstract visibility package stereotype "interface"
+      cpp_decl "${comment}${template}class ${name}${inherit} {
+${members}};
+${inlines}
+"
+      java_decl "${comment}${@}${visibility}${static}interface ${name}${extends} {
+${members}}
+"
+      php_decl "${comment}interface ${name}${extends} {
+${members}}
+"
+      python_2_2 python_decl "class ${name}${inherit}:
+${docstring}${members}
+"
+      idl_decl "${comment}${abstract}${local}interface ${name}${inherit} {
+${members}};
+"
+      explicit_switch_type ""
+      mysql_decl ""
+      
+      operation 128030 "GetKey"
+	public explicit_return_type "std::string const&"
+	nparams 0
+	
+	
+	
+	
+	
+      end
+
+      operation 128158 "GetLogDomainName"
+	public explicit_return_type "std::string const&"
+	nparams 0
+	
+	
+	
+	
+	
+      end
+
+      operation 128286 "AddLoggerProvider"
+	public explicit_return_type "void"
+	nparams 1
+	  param in name "" explicit_type "ILoggerProvider_S"
+	
+	
+	
+	
+	
+      end
+
+      operation 128414 "SetLevel"
+	public explicit_return_type "void"
+	nparams 1
+	  param in name "" explicit_type "LogLevelType"
+	
+	
+	
+	
+	
+      end
+
+      operation 128542 "SetPattern"
+	public explicit_return_type "void"
+	nparams 1
+	  param in name "" explicit_type "std::string const&"
+	
+	
+	
+	
+	
+      end
+
+      operation 128670 "IsLoggable"
+	public explicit_return_type "bool"
+	nparams 1
+	  param in name "" explicit_type "LogLevelType"
+	
+	
+	
+	
+	
+      end
+
+      operation 128798 "Log"
+	public explicit_return_type "void"
+	nparams 2
+	  param in name "" explicit_type "LogLevelType"
+	  param in name "" explicit_type "std::string const&"
+	
+	
+	
+	
+	
+      end
+
+      operation 135326 "Trace"
+	public explicit_return_type "void"
+	nparams 1
+	  param in name "" explicit_type "std::string const&"
+	
+	
+	
+	
+	
+      end
+
+      operation 135454 "Debug"
+	public explicit_return_type "void"
+	nparams 1
+	  param in name "" explicit_type "std::string const&"
+	
+	
+	
+	
+	
+      end
+
+      operation 135582 "Info"
+	public explicit_return_type "void"
+	nparams 1
+	  param in name "" explicit_type "std::string const&"
+	
+	
+	
+	
+	
+      end
+
+      operation 135710 "Warn"
+	public explicit_return_type "void"
+	nparams 1
+	  param in name "" explicit_type "std::string const&"
+	
+	
+	
+	
+	
+      end
+
+      operation 135838 "Error"
+	public explicit_return_type "void"
+	nparams 1
+	  param in name "" explicit_type "std::string const&"
+	
+	
+	
+	
+	
+      end
+
+      operation 135966 "Critical"
+	public explicit_return_type "void"
+	nparams 1
+	  param in name "" explicit_type "std::string const&"
+	
+	
+	
+	
+	
+      end
+
+      classrelation 135198 // <dependency>
+	relation 135198 -_->
+	  a public
+	    cpp default "#include in source"
+	    classrelation_ref 135198 // <dependency>
+	  b parent class_ref 134558 // LogLevelType
+      end
+
+      classrelation 135326 // <dependency>
+	relation 135326 -_->
+	  a public
+	    cpp default "#include in source"
+	    classrelation_ref 135326 // <dependency>
+	  b parent class_ref 141598 // ILoggerProvider
+      end
+    end
+
+    class 134558 "LogLevelType"
+      visibility package stereotype "enum_class"
+      cpp_decl "${comment}enum class ${name} {
+${items}};
+"
+      java_decl "${comment}${@}${visibility}${static}${final}${abstract}enum ${name}${implements} {
+${items};
+${members}}
+"
+      php_decl "${comment}${visibility}final class ${name} {
+${items}}
+"
+      python_2_2 python_decl "class ${name}:
+${docstring}${members}
+"
+      idl_decl "${comment}enum ${name} {
+${items}};
+"
+      explicit_switch_type ""
+      mysql_decl ""
+      
+      attribute 134558 "Trace"
+	public type class_ref 134558 // LogLevelType
+	cpp_decl "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} ${name}${value};
+"
+	java_decl ""
+	php_decl ""
+	python_decl ""
+	idl_decl ""
+	mysql_decl ""
+	MysqlColumn
+      end
+
+      attribute 134814 "Debug"
+	public type class_ref 134558 // LogLevelType
+	cpp_decl "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} ${name}${value};
+"
+	java_decl ""
+	php_decl ""
+	python_decl ""
+	idl_decl ""
+	mysql_decl ""
+	MysqlColumn
+      end
+
+      attribute 134942 "Info"
+	public type class_ref 134558 // LogLevelType
+	cpp_decl "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} ${name}${value};
+"
+	java_decl ""
+	php_decl ""
+	python_decl ""
+	idl_decl ""
+	mysql_decl ""
+	MysqlColumn
+      end
+
+      attribute 135070 "Warn"
+	public type class_ref 134558 // LogLevelType
+	cpp_decl "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} ${name}${value};
+"
+	java_decl ""
+	php_decl ""
+	python_decl ""
+	idl_decl ""
+	mysql_decl ""
+	MysqlColumn
+      end
+
+      attribute 135198 "Error"
+	public type class_ref 134558 // LogLevelType
+	cpp_decl "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} ${name}${value};
+"
+	java_decl ""
+	php_decl ""
+	python_decl ""
+	idl_decl ""
+	mysql_decl ""
+	MysqlColumn
+      end
+
+      attribute 135326 "Critical"
+	public type class_ref 134558 // LogLevelType
+	cpp_decl "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} ${name}${value};
+"
+	java_decl ""
+	php_decl ""
+	python_decl ""
+	idl_decl ""
+	mysql_decl ""
+	MysqlColumn
+      end
+
+      attribute 135454 "Off"
+	public type class_ref 134558 // LogLevelType
+	cpp_decl "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} ${name}${value};
+"
+	java_decl ""
+	php_decl ""
+	python_decl ""
+	idl_decl ""
+	mysql_decl ""
+	MysqlColumn
+      end
+    end
+
+    class 141086 "LoggerProviderType"
+      visibility package stereotype "enum_class"
+      cpp_decl "${comment}enum class ${name} {
+${items}};
+"
+      java_decl "${comment}${@}${visibility}${static}${final}${abstract}enum ${name}${implements} {
+${items};
+${members}}
+"
+      php_decl "${comment}${visibility}final class ${name} {
+${items}}
+"
+      python_2_2 python_decl "class ${name}:
+${docstring}${members}
+"
+      idl_decl "${comment}enum ${name} {
+${items}};
+"
+      explicit_switch_type ""
+      mysql_decl ""
+      
+      attribute 141982 "StandardOutput"
+	public type class_ref 141086 // LoggerProviderType
+	cpp_decl "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} ${name}${value};
+"
+	java_decl ""
+	php_decl ""
+	python_decl ""
+	idl_decl ""
+	mysql_decl ""
+	MysqlColumn
+      end
+
+      attribute 142110 "BasicFile"
+	public type class_ref 141086 // LoggerProviderType
+	cpp_decl "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} ${name}${value};
+"
+	java_decl ""
+	php_decl ""
+	python_decl ""
+	idl_decl ""
+	mysql_decl ""
+	MysqlColumn
+      end
+
+      attribute 142238 "OutputStream"
+	public type class_ref 141086 // LoggerProviderType
+	cpp_decl "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} ${name}${value};
+"
+	java_decl ""
+	php_decl ""
+	python_decl ""
+	idl_decl ""
+	mysql_decl ""
+	MysqlColumn
+      end
+
+      attribute 142366 "MSVC"
+	public type class_ref 141086 // LoggerProviderType
+	cpp_decl "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} ${name}${value};
+"
+	java_decl ""
+	php_decl ""
+	python_decl ""
+	idl_decl ""
+	mysql_decl ""
+	MysqlColumn
+      end
+
+      attribute 142494 "Null"
+	public type class_ref 141086 // LoggerProviderType
+	cpp_decl "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} ${name}${value};
+"
+	java_decl ""
+	php_decl ""
+	python_decl ""
+	idl_decl ""
+	mysql_decl ""
+	MysqlColumn
+      end
+    end
+
+    class 141214 "LoggerFactoryType"
+      visibility package stereotype "enum_class"
+      cpp_decl "${comment}enum class ${name} {
+${items}};
+"
+      java_decl "${comment}${@}${visibility}${static}${final}${abstract}enum ${name}${implements} {
+${items};
+${members}}
+"
+      php_decl "${comment}${visibility}final class ${name} {
+${items}}
+"
+      python_2_2 python_decl "class ${name}:
+${docstring}${members}
+"
+      idl_decl "${comment}enum ${name} {
+${items}};
+"
+      explicit_switch_type ""
+      mysql_decl ""
+      
+      attribute 142622 "SpdLog"
+	public type class_ref 141214 // LoggerFactoryType
+	cpp_decl "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} ${name}${value};
+"
+	java_decl ""
+	php_decl ""
+	python_decl ""
+	idl_decl ""
+	mysql_decl ""
+	MysqlColumn
+      end
+    end
+
+    class 141342 "IWrappable"
+      abstract visibility package stereotype "interface"
+      cpp_decl "${comment}${template}class ${name}${inherit} {
+${members}};
+${inlines}
+"
+      java_decl "${comment}${@}${visibility}${static}interface ${name}${extends} {
+${members}}
+"
+      php_decl "${comment}interface ${name}${extends} {
+${members}}
+"
+      python_2_2 python_decl "class ${name}${inherit}:
+${docstring}${members}
+"
+      idl_decl "${comment}${abstract}${local}interface ${name}${inherit} {
+${members}};
+"
+      explicit_switch_type ""
+      mysql_decl ""
+      
+      operation 142494 "GetUnderlyingImplementation"
+	abstract cpp_virtual public explicit_return_type "std::any"
+	nparams 0
+	cpp_decl "    ${comment}${friend}${static}${inline}${virtual}${typeprefix}${type} ${name}${(}${)}${const}${volatile}${throw}${abstract};
+"
+	
+	
+	
+	
+      end
+
+      operation 142622 "GetImplementationClassName"
+	abstract cpp_virtual public explicit_return_type "std::string const&"
+	nparams 0
+	cpp_decl "    ${comment}${friend}${static}${inline}${virtual}${typeprefix}${type} ${name}${(}${)}${const}${volatile}${throw}${abstract};
+"
+	
+	
+	
+	
+      end
+
+      operation 142750 "Unwrap"
+	public explicit_return_type "T"
+	nparams 0
+	cpp_decl "    ${comment}${friend}${static}${inline}${virtual}${typeprefix}${type} ${name}${(}${)}${const}${volatile}${throw}${abstract};
+"
+	cpp_def "${comment}${inline}${typeprefix}${type} ${class}::${name}${(}${)}${const}${volatile}${throw}${staticnl}{
+  ${body}}
+"
+	
+	
+	
+	
+      end
+    end
+
+    class 141470 "ILogLevel"
+      abstract visibility package stereotype "interface"
+      cpp_decl "${comment}${template}class ${name}${inherit} {
+${members}};
+${inlines}
+"
+      java_decl "${comment}${@}${visibility}${static}interface ${name}${extends} {
+${members}}
+"
+      php_decl "${comment}interface ${name}${extends} {
+${members}}
+"
+      python_2_2 python_decl ""
+      idl_decl "${comment}${abstract}${local}interface ${name}${inherit} {
+${members}};
+"
+      explicit_switch_type ""
+      mysql_decl ""
+      
+      operation 142878 "GetType"
+	abstract cpp_virtual public return_type class_ref 134558 // LogLevelType
+	nparams 0
+	cpp_decl "    ${comment}${friend}${static}${inline}${virtual}${typeprefix}${type} ${name}${(}${)}${const}${volatile}${throw}${abstract};
+"
+	
+	
+	
+	
+      end
+
+      operation 143006 "SetType"
+	abstract cpp_virtual public explicit_return_type "void"
+	nparams 1
+	  param in name "" type class_ref 134558 // LogLevelType
+	cpp_decl "    ${comment}${friend}${static}${inline}${virtual}${typeprefix}${type} ${name}${(}${t0} ${p0}${v0}${)}${const}${volatile}${throw}${abstract};
+"
+	
+	
+	
+	
+      end
+
+      classrelation 134558 // <generalisation>
+	relation 134558 ---|>
+	  a public
+	    cpp default "${type}"
+	    classrelation_ref 134558 // <generalisation>
+	  b parent class_ref 141342 // IWrappable
+      end
+
+      classrelation 134814 // <dependency>
+	relation 134814 -_->
+	  a public
+	    cpp default "#include in source"
+	    classrelation_ref 134814 // <dependency>
+	  b parent class_ref 134558 // LogLevelType
+      end
+    end
+
+    class 141598 "ILoggerProvider"
+      abstract visibility package stereotype "interface"
+      cpp_decl "${comment}${template}class ${name}${inherit} {
+${members}};
+${inlines}
+"
+      java_decl "${comment}${@}${visibility}${static}interface ${name}${extends} {
+${members}}
+"
+      php_decl "${comment}interface ${name}${extends} {
+${members}}
+"
+      python_2_2 python_decl ""
+      idl_decl "${comment}${abstract}${local}interface ${name}${inherit} {
+${members}};
+"
+      explicit_switch_type ""
+      mysql_decl ""
+      
+      comment "Store or display logs to a particular medium."
+      classrelation 134686 // <generalisation>
+	relation 134686 ---|>
+	  a public
+	    cpp default "${type}"
+	    classrelation_ref 134686 // <generalisation>
+	  b parent class_ref 141342 // IWrappable
+      end
+
+      operation 143134 "GetOwnerKey"
+	abstract cpp_virtual public explicit_return_type "std::string const&"
+	nparams 0
+	cpp_decl "    ${comment}${friend}${static}${inline}${virtual}${typeprefix}${type} ${name}${(}${)}${const}${volatile}${throw}${abstract};
+"
+	
+	
+	
+	
+      end
+
+      operation 143262 "GetLogDomainName"
+	abstract cpp_virtual public explicit_return_type "std::string const&"
+	nparams 0
+	cpp_decl "    ${comment}${friend}${static}${inline}${virtual}${typeprefix}${type} ${name}${(}${)}${const}${volatile}${throw}${abstract};
+"
+	
+	
+	
+	
+      end
+
+      operation 143390 "GetType"
+	abstract cpp_virtual public return_type class_ref 141086 // LoggerProviderType
+	nparams 0
+	cpp_decl "    ${comment}${friend}${static}${inline}${virtual}${typeprefix}${type} ${name}${(}${)}${const}${volatile}${throw}${abstract};
+"
+	
+	
+	
+	
+      end
+
+      operation 143518 "SetLevel"
+	abstract cpp_virtual public explicit_return_type "void"
+	nparams 1
+	  param in name "" type class_ref 134558 // LogLevelType
+	cpp_decl "    ${comment}${friend}${static}${inline}${virtual}${typeprefix}${type} ${name}${(}${t0} ${p0}${v0}${)}${const}${volatile}${throw}${abstract};
+"
+	
+	
+	
+	
+      end
+
+      classrelation 134942 // <dependency>
+	relation 134942 -_->
+	  a public
+	    cpp default "#include in source"
+	    classrelation_ref 134942 // <dependency>
+	  b parent class_ref 134558 // LogLevelType
+      end
+
+      classrelation 135070 // <dependency>
+	relation 135070 -_->
+	  a public
+	    cpp default "#include in source"
+	    classrelation_ref 135070 // <dependency>
+	  b parent class_ref 141086 // LoggerProviderType
+      end
+    end
+
+    class 141726 "LoggerProviderBlueprint"
+      visibility package 
+      cpp_decl "${comment}${template}class ${name}${inherit} {
+${members}};
+${inlines}
+"
+      java_decl ""
+      php_decl ""
+      python_2_2 python_decl ""
+      idl_decl ""
+      explicit_switch_type ""
+      mysql_decl ""
+      
+      operation 143902 "LoggerProviderBlueprint"
+	public explicit_return_type ""
+	nparams 2
+	  param in name "" type class_ref 141086 // LoggerProviderType
+	  param in name "" type class_ref 134558 // LogLevelType
+	cpp_decl "    ${comment}${inline}${typeprefix}${name}${(}${t0} ${p0}${v0}, ${t1} ${p1}${v1}${)}${volatile}${throw};
+"
+	cpp_def "${comment}${inline}${typeprefix}${class}::${name}${(}${t0} ${p0}, ${t1} ${p1}${)}${volatile}${throw} {
+  ${body}}
+"
+	
+	
+	
+	
+      end
+
+      operation 143646 "GetLoggerProviderType"
+	public return_type class_ref 141086 // LoggerProviderType
+	nparams 0
+	cpp_decl "    ${comment}${friend}${static}${inline}${virtual}${typeprefix}${type} ${name}${(}${)}${const}${volatile}${throw}${abstract};
+"
+	cpp_def "${comment}${inline}${typeprefix}${type} ${class}::${name}${(}${)}${const}${volatile}${throw}${staticnl}{
+  ${body}}
+"
+	
+	
+	
+	
+      end
+
+      operation 143774 "GetLogLevelType"
+	public return_type class_ref 134558 // LogLevelType
+	nparams 0
+	cpp_decl "    ${comment}${friend}${static}${inline}${virtual}${typeprefix}${type} ${name}${(}${)}${const}${volatile}${throw}${abstract};
+"
+	cpp_def "${comment}${inline}${typeprefix}${type} ${class}::${name}${(}${)}${const}${volatile}${throw}${staticnl}{
+  ${body}}
+"
+	
+	
+	
+	
+      end
+
+      attribute 142750 "m_loggerProviderType"
+	private type class_ref 141086 // LoggerProviderType
+	cpp_decl "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} ${name}${value};
+"
+	java_decl ""
+	php_decl ""
+	python_decl ""
+	idl_decl ""
+	mysql_decl ""
+	MysqlColumn
+      end
+
+      attribute 142878 "m_logLevelType"
+	private type class_ref 134558 // LogLevelType
+	cpp_decl "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} ${name}${value};
+"
+	java_decl ""
+	php_decl ""
+	python_decl ""
+	idl_decl ""
+	mysql_decl ""
+	MysqlColumn
+      end
+
+      classrelation 135454 // <dependency>
+	relation 135454 -_->
+	  a public
+	    cpp default "#include in source"
+	    classrelation_ref 135454 // <dependency>
+	  b parent class_ref 141086 // LoggerProviderType
+      end
+
+      classrelation 135582 // <dependency>
+	relation 135582 -_->
+	  a public
+	    cpp default "#include in source"
+	    classrelation_ref 135582 // <dependency>
+	  b parent class_ref 134558 // LogLevelType
+      end
+    end
+
+    class 141854 "ILoggingGlobalConfiguration"
+      abstract visibility package stereotype "interface"
+      cpp_decl "${comment}${template}class ${name}${inherit} {
+${members}};
+${inlines}
+"
+      java_decl "${comment}${@}${visibility}${static}interface ${name}${extends} {
+${members}}
+"
+      php_decl "${comment}interface ${name}${extends} {
+${members}}
+"
+      python_2_2 python_decl ""
+      idl_decl "${comment}${abstract}${local}interface ${name}${inherit} {
+${members}};
+"
+      explicit_switch_type ""
+      mysql_decl ""
+      
+      operation 144030 "GetDefaultLogFileDirectory"
+	abstract cpp_virtual public explicit_return_type "LogFileName const&"
+	nparams 0
+	cpp_decl "    ${comment}${friend}${static}${inline}${virtual}${typeprefix}${type} ${name}${(}${)}${const}${volatile}${throw}${abstract};
+"
+	
+	
+	
+	
+      end
+
+      operation 144158 "GetLogDomains"
+	abstract cpp_virtual public explicit_return_type "std::set<std::string> const&"
+	nparams 0
+	cpp_decl "    ${comment}${friend}${static}${inline}${virtual}${typeprefix}${type} ${name}${(}${)}${const}${volatile}${throw}${abstract};
+"
+	
+	
+	
+	
+      end
+
+      operation 144286 "GetLogFileDirectory"
+	abstract cpp_virtual public explicit_return_type "LogFileName const&"
+	nparams 1
+	  param in name "aLogDomainName" explicit_type "std::string const&"
+	cpp_decl "    ${comment}${friend}${static}${inline}${virtual}${typeprefix}${type} ${name}${(}const ${t0} & ${p0}${v0}${)}${const}${volatile}${throw}${abstract};
+"
+	
+	
+	
+	
+      end
+
+      operation 144414 "GetLoggerProviderBlueprints"
+	abstract cpp_virtual public explicit_return_type "std::vector<LoggerProviderBlueprint> const&"
+	nparams 1
+	  param in name "aLogDomainName" explicit_type "std::string const&"
+	cpp_decl "    ${comment}${friend}${static}${inline}${virtual}${typeprefix}${type} ${name}${(}const ${t0} & ${p0}${v0}${)}${const}${volatile}${throw}${abstract};
+"
+	
+	
+	
+	
+      end
+
+      operation 144542 "GetDependencies"
+	public explicit_return_type "std::vector<std::string> const&"
+	nparams 1
+	  param in name "aLogDomainName" explicit_type "std::string const&"
+	cpp_decl "    ${comment}${friend}${static}${inline}${virtual}${typeprefix}${type} ${name}${(}const ${t0} & ${p0}${v0}${)}${const}${volatile}${throw}${abstract};
+"
+	cpp_def "${comment}${inline}${typeprefix}${type} ${class}::${name}${(}const ${t0} & ${p0}${)}${const}${volatile}${throw}${staticnl}{
+  ${body}}
+"
+	
+	
+	
+	
+      end
+
+      classrelation 135710 // <dependency>
+	relation 135710 -_->
+	  a public
+	    cpp default "#include in source"
+	    classrelation_ref 135710 // <dependency>
+	  b parent class_ref 141982 // LogFileName
+      end
+
+      classrelation 135838 // <dependency>
+	relation 135838 -_->
+	  a public
+	    cpp default "#include in source"
+	    classrelation_ref 135838 // <dependency>
+	  b parent class_ref 141726 // LoggerProviderBlueprint
+      end
+    end
+
+    class 141982 "LogFileName"
+      visibility package 
+      cpp_decl "${comment}${template}class ${name}${inherit} {
+${members}};
+${inlines}
+"
+      java_decl ""
+      php_decl ""
+      python_2_2 python_decl ""
+      idl_decl ""
+      explicit_switch_type ""
+      mysql_decl ""
+      
+    end
+
+    class 142110 "ILoggingLocalConfiguration"
+      abstract visibility package stereotype "interface"
+      cpp_decl "${comment}${template}class ${name}${inherit} {
+${members}};
+${inlines}
+"
+      java_decl "${comment}${@}${visibility}${static}interface ${name}${extends} {
+${members}}
+"
+      php_decl "${comment}interface ${name}${extends} {
+${members}}
+"
+      python_2_2 python_decl ""
+      idl_decl "${comment}${abstract}${local}interface ${name}${inherit} {
+${members}};
+"
+      explicit_switch_type ""
+      mysql_decl ""
+      
+      operation 144670 "GetLoggerKey"
+	abstract cpp_virtual public explicit_return_type "std::string const&"
+	nparams 0
+	cpp_decl "    ${comment}${friend}${static}${inline}${virtual}${typeprefix}${type} ${name}${(}${)}${const}${volatile}${throw}${abstract};
+"
+	
+	
+	
+	
+      end
+
+      operation 144798 "GetLevel"
+	abstract cpp_virtual public return_type class_ref 134558 // LogLevelType
+	nparams 0
+	cpp_decl "    ${comment}${friend}${static}${inline}${virtual}${typeprefix}${type} ${name}${(}${)}${const}${volatile}${throw}${abstract};
+"
+	
+	
+	
+	
+      end
+
+      operation 144926 "GetPattern"
+	abstract cpp_virtual public explicit_return_type "std::string const&"
+	nparams 0
+	cpp_decl "    ${comment}${friend}${static}${inline}${virtual}${typeprefix}${type} ${name}${(}${)}${const}${volatile}${throw}${abstract};
+"
+	
+	
+	
+	
+      end
+
+      operation 145054 "GetLogFileName"
+	abstract cpp_virtual public explicit_return_type "LogFileName const&"
+	nparams 0
+	cpp_decl "    ${comment}${friend}${static}${inline}${virtual}${typeprefix}${type} ${name}${(}${)}${const}${volatile}${throw}${abstract};
+"
+	
+	
+	
+	
+      end
+
+      operation 145182 "ShouldTruncate"
+	abstract cpp_virtual public explicit_return_type "bool"
+	nparams 0
+	cpp_decl "    ${comment}${friend}${static}${inline}${virtual}${typeprefix}${type} ${name}${(}${)}${const}${volatile}${throw}${abstract};
+"
+	
+	
+	
+	
+      end
+
+      operation 145310 "GetOutputStream"
+	abstract cpp_virtual public explicit_return_type "std::shared_ptr<std::ostream>"
+	nparams 0
+	cpp_decl "    ${comment}${friend}${static}${inline}${virtual}${typeprefix}${type} ${name}${(}${)}${const}${volatile}${throw}${abstract};
+"
+	
+	
+	
+	
+      end
+
+      operation 145438 "ShouldForceFlush"
+	abstract cpp_virtual public explicit_return_type "bool"
+	nparams 0
+	cpp_decl "    ${comment}${friend}${static}${inline}${virtual}${typeprefix}${type} ${name}${(}${)}${const}${volatile}${throw}${abstract};
+"
+	
+	
+	
+	
+      end
+
+      operation 145566 "GetLogDomainName"
+	abstract cpp_virtual public explicit_return_type "std::string const&"
+	nparams 0
+	cpp_decl "    ${comment}${friend}${static}${inline}${virtual}${typeprefix}${type} ${name}${(}${)}${const}${volatile}${throw}${abstract};
+"
+	
+	
+	
+	
+      end
+
+      classrelation 135966 // <dependency>
+	relation 135966 -_->
+	  a public
+	    cpp default "#include in source"
+	    classrelation_ref 135966 // <dependency>
+	  b parent class_ref 141982 // LogFileName
+      end
+
+      classrelation 136094 // <dependency>
+	relation 136094 -_->
+	  a public
+	    cpp default "#include in source"
+	    classrelation_ref 136094 // <dependency>
+	  b parent class_ref 134558 // LogLevelType
+      end
+    end
+
+    class 142238 "LoggingLocalConfigurationBase"
+      visibility package 
+      cpp_decl "${comment}${template}class ${name}${inherit} {
+${members}};
+${inlines}
+"
+      java_decl ""
+      php_decl ""
+      python_2_2 python_decl ""
+      idl_decl ""
+      explicit_switch_type ""
+      mysql_decl ""
+      
+      classrelation 136222 // <realization>
+	relation 136222 -_-|>
+	  a public
+	    cpp default "${type}"
+	    classrelation_ref 136222 // <realization>
+	  b parent class_ref 142110 // ILoggingLocalConfiguration
+      end
+
+      operation 145950 "LoggingLocalConfigurationBase"
+	public explicit_return_type ""
+	nparams 1
+	  param in name "aLogDomainName" explicit_type "std::string const&"
+	cpp_decl "    ${comment}${inline}${typeprefix}${name}${(}const ${t0} & ${p0}${v0}${)}${volatile}${throw};
+"
+	cpp_def "${comment}${inline}${typeprefix}${class}::${name}${(}const ${t0} & ${p0}${)}${volatile}${throw} {
+  ${body}}
+"
+	
+	
+	
+	
+      end
+
+      operation 146078 "LoggingLocalConfigurationBase"
+	public explicit_return_type ""
+	nparams 3
+	  param in name "aLoggerKey" explicit_type "std::string const&"
+	  param in name "aLogFileName" explicit_type "LogFileName const&"
+	  param in name "aLogDomainName" explicit_type "std::string const&"
+	cpp_decl "    ${comment}${inline}${typeprefix}${name}${(}const ${t0} & ${p0}${v0}, const ${t1} & ${p1}${v1}, const ${t2} & ${p2}${v2}${)}${volatile}${throw};
+"
+	cpp_def "${comment}${inline}${typeprefix}${class}::${name}${(}const ${t0} & ${p0}, const ${t1} & ${p1}, const ${t2} & ${p2}${)}${volatile}${throw} {
+  ${body}}
+"
+	
+	
+	
+	
+      end
+
+      operation 145694 "SetLoggerKey"
+	protected explicit_return_type "void"
+	nparams 1
+	  param in name "aLoggerKey" explicit_type "std::string const&"
+	cpp_decl "    ${comment}${friend}${static}${inline}${virtual}${typeprefix}${type} ${name}${(}const ${t0} & ${p0}${v0}${)}${const}${volatile}${throw}${abstract};
+"
+	cpp_def "${comment}${inline}${typeprefix}${type} ${class}::${name}${(}const ${t0} & ${p0}${)}${const}${volatile}${throw}${staticnl}{
+  ${body}}
+"
+	
+	
+	
+	
+      end
+
+      operation 145822 "SetLogFileName"
+	protected explicit_return_type "void"
+	nparams 1
+	  param in name "aLogFileName" explicit_type "LogFileName const&"
+	cpp_decl "    ${comment}${friend}${static}${inline}${virtual}${typeprefix}${type} ${name}${(}const ${t0} & ${p0}${v0}${)}${const}${volatile}${throw}${abstract};
+"
+	cpp_def "${comment}${inline}${typeprefix}${type} ${class}::${name}${(}const ${t0} & ${p0}${)}${const}${volatile}${throw}${staticnl}{
+  ${body}}
+"
+	
+	
+	
+	
+      end
+
+      attribute 143006 "m_loggerKey"
+	private explicit_type "std::string"
+	cpp_decl "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} ${name}${value};
+"
+	java_decl ""
+	php_decl ""
+	python_decl ""
+	idl_decl ""
+	mysql_decl ""
+	MysqlColumn
+      end
+
+      attribute 143134 "m_level"
+	private type class_ref 134558 // LogLevelType
+	cpp_decl "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} ${name}${value};
+"
+	java_decl ""
+	php_decl ""
+	python_decl ""
+	idl_decl ""
+	mysql_decl ""
+	MysqlColumn
+      end
+
+      attribute 143262 "m_pattern"
+	private explicit_type "std::string"
+	cpp_decl "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} ${name}${value};
+"
+	java_decl ""
+	php_decl ""
+	python_decl ""
+	idl_decl ""
+	mysql_decl ""
+	MysqlColumn
+      end
+
+      attribute 143390 "m_logFileName"
+	private type class_ref 141982 // LogFileName
+	cpp_decl "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} ${name}${value};
+"
+	java_decl ""
+	php_decl ""
+	python_decl ""
+	idl_decl ""
+	mysql_decl ""
+	MysqlColumn
+      end
+
+      attribute 143518 "m_shouldTruncate"
+	private explicit_type "bool"
+	cpp_decl "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} ${name}${value};
+"
+	java_decl ""
+	php_decl ""
+	python_decl ""
+	idl_decl ""
+	mysql_decl ""
+	MysqlColumn
+      end
+
+      attribute 143646 "m_outputStream"
+	private explicit_type "std::shared_ptr<std::ostream>"
+	cpp_decl "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} ${name}${value};
+"
+	java_decl ""
+	php_decl ""
+	python_decl ""
+	idl_decl ""
+	mysql_decl ""
+	MysqlColumn
+      end
+
+      attribute 143774 "m_shouldForceFlush"
+	private explicit_type "bool"
+	cpp_decl "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} ${name}${value};
+"
+	java_decl ""
+	php_decl ""
+	python_decl ""
+	idl_decl ""
+	mysql_decl ""
+	MysqlColumn
+      end
+
+      attribute 143902 "m_logDomainName"
+	private explicit_type "std::string"
+	cpp_decl "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} ${name}${value};
+"
+	java_decl ""
+	php_decl ""
+	python_decl ""
+	idl_decl ""
+	mysql_decl ""
+	MysqlColumn
+      end
+    end
+
+    class 142366 "ILoggerFactory"
+      abstract visibility package stereotype "interface"
+      cpp_decl "${comment}${template}class ${name}${inherit} {
+${members}};
+${inlines}
+"
+      java_decl "${comment}${@}${visibility}${static}interface ${name}${extends} {
+${members}}
+"
+      php_decl "${comment}interface ${name}${extends} {
+${members}}
+"
+      python_2_2 python_decl ""
+      idl_decl "${comment}${abstract}${local}interface ${name}${inherit} {
+${members}};
+"
+      explicit_switch_type ""
+      mysql_decl ""
+      
+      operation 146206 "Setup"
+	abstract cpp_virtual public explicit_return_type "void"
+	nparams 1
+	  param in name "" explicit_type "ILoggingGlobalConfiguration_S"
+	cpp_decl "    ${comment}${friend}${static}${inline}${virtual}${typeprefix}${type} ${name}${(}const ${t0} & ${p0}${v0}${)}${const}${volatile}${throw}${abstract};
+"
+	
+	
+	
+	
+      end
+
+      operation 146334 "UpdateAndGetLogger"
+	abstract cpp_virtual public explicit_return_type "ILogger_S"
+	nparams 0
+	cpp_decl "    ${comment}${friend}${static}${inline}${virtual}${typeprefix}${type} ${name}${(}${)}${const}${volatile}${throw}${abstract};
+"
+	
+	
+	
+	
+      end
+
+      operation 146462 "UpdateAndGetLogger"
+	abstract cpp_virtual public explicit_return_type "ILogger_S"
+	nparams 1
+	  param in name "" explicit_type "ILoggingLocalConfiguration&"
+	cpp_decl "    ${comment}${friend}${static}${inline}${virtual}${typeprefix}${type} ${name}${(}const ${t0} & ${p0}${v0}${)}${const}${volatile}${throw}${abstract};
+"
+	
+	
+	
+	
+      end
+
+      classrelation 136350 // <dependency>
+	relation 136350 -_->
+	  a public
+	    cpp default "#include in source"
+	    classrelation_ref 136350 // <dependency>
+	  b parent class_ref 141854 // ILoggingGlobalConfiguration
+      end
+
+      classrelation 136478 // <dependency>
+	relation 136478 -_->
+	  a public
+	    cpp default "#include in source"
+	    classrelation_ref 136478 // <dependency>
+	  b parent class_ref 142110 // ILoggingLocalConfiguration
+      end
+
+      classrelation 136606 // <dependency>
+	relation 136606 -_->
+	  stereotype "instantiate"
+	  a public
+	    cpp default "#include in source"
+	    classrelation_ref 136606 // <dependency>
+	  b parent class_ref 128030 // ILogger
+      end
+    end
+
+    class 142494 "ILoggingGlobalConfigurationBuilder"
+      abstract visibility package stereotype "interface"
+      cpp_decl "${comment}${template}class ${name}${inherit} {
+${members}};
+${inlines}
+"
+      java_decl "${comment}${@}${visibility}${static}interface ${name}${extends} {
+${members}}
+"
+      php_decl "${comment}interface ${name}${extends} {
+${members}}
+"
+      python_2_2 python_decl ""
+      idl_decl "${comment}${abstract}${local}interface ${name}${inherit} {
+${members}};
+"
+      explicit_switch_type ""
+      mysql_decl ""
+      
+      classrelation 136734 // <dependency>
+	relation 136734 -_->
+	  stereotype "instantiate"
+	  a public
+	    cpp default "#include in source"
+	    classrelation_ref 136734 // <dependency>
+	  b parent class_ref 141854 // ILoggingGlobalConfiguration
+      end
+
+      operation 146590 "SetDefaultLogFileDirectory"
+	abstract cpp_virtual public explicit_return_type "ILoggingGlobalConfigurationBuilder&"
+	nparams 1
+	  param in name "" explicit_type "LogFileName const&"
+	cpp_decl "    ${comment}${friend}${static}${inline}${virtual}${typeprefix}${type} ${name}${(}const ${t0} & ${p0}${v0}${)}${const}${volatile}${throw}${abstract};
+"
+	
+	
+	
+	
+      end
+
+      operation 146718 "SetLogFileDirectory"
+	abstract cpp_virtual public explicit_return_type "ILoggingGlobalConfigurationBuilder&"
+	nparams 2
+	  param in name "aLogDomainName" explicit_type "std::string const&"
+	  param in name "" explicit_type "LogFileName const&"
+	cpp_decl "    ${comment}${friend}${static}${inline}${virtual}${typeprefix}${type} ${name}${(}const ${t0} & ${p0}${v0}, const ${t1} & ${p1}${v1}${)}${const}${volatile}${throw}${abstract};
+"
+	
+	
+	
+	
+      end
+
+      operation 146846 "AddLoggerProviderBlueprint"
+	abstract cpp_virtual public explicit_return_type "ILoggingGlobalConfigurationBuilder&"
+	nparams 3
+	  param in name "aLogDomainName" explicit_type "std::string const&"
+	  param in name "" type class_ref 141086 // LoggerProviderType
+	  param in name "" type class_ref 134558 // LogLevelType
+	cpp_decl "    ${comment}${friend}${static}${inline}${virtual}${typeprefix}${type} ${name}${(}const ${t0} & ${p0}${v0}, ${t1} ${p1}${v1}, ${t2} ${p2}${v2}${)}${const}${volatile}${throw}${abstract};
+"
+	
+	
+	
+	
+      end
+
+      operation 146974 "AddDependencyToLogDomain"
+	abstract cpp_virtual public explicit_return_type "ILoggingGlobalConfigurationBuilder&"
+	nparams 2
+	  param in name "aLogDomainName" explicit_type "std::string const&"
+	  param in name "aDependency" explicit_type "std::string const&"
+	cpp_decl "    ${comment}${friend}${static}${inline}${virtual}${typeprefix}${type} ${name}${(}const ${t0} & ${p0}${v0}, const ${t1} & ${p1}${v1}${)}${const}${volatile}${throw}${abstract};
+"
+	
+	
+	
+	
+      end
+
+      operation 147102 "GetResult"
+	abstract cpp_virtual public explicit_return_type "ILoggingGlobalConfiguration_S"
+	nparams 0
+	cpp_decl "    ${comment}${friend}${static}${inline}${virtual}${typeprefix}${type} ${name}${(}${)}${const}${volatile}${throw}${abstract};
+"
+	
+	
+	
+	
+      end
+
+      classrelation 136862 // <dependency>
+	relation 136862 -_->
+	  a public
+	    cpp default "#include in source"
+	    classrelation_ref 136862 // <dependency>
+	  b parent class_ref 141982 // LogFileName
+      end
+
+      classrelation 143646 // <dependency>
+	relation 143646 -_->
+	  a public
+	    cpp default "#include in source"
+	    classrelation_ref 143646 // <dependency>
+	  b parent class_ref 141086 // LoggerProviderType
+      end
+
+      classrelation 143774 // <dependency>
+	relation 143774 -_->
+	  a public
+	    cpp default "#include in source"
+	    classrelation_ref 143774 // <dependency>
+	  b parent class_ref 134558 // LogLevelType
+      end
+    end
+
+    class 142622 "LoggerFactoryProducer"
+      visibility package 
+      cpp_decl "${comment}${template}class ${name}${inherit} {
+${members}};
+${inlines}
+"
+      java_decl ""
+      php_decl ""
+      python_2_2 python_decl ""
+      idl_decl ""
+      explicit_switch_type ""
+      mysql_decl ""
+      
+      operation 147230 "GetInstance"
+	class_operation public explicit_return_type "LoggerFactoryProducer&"
+	nparams 0
+	cpp_decl "    ${comment}${friend}${static}${inline}${virtual}${typeprefix}${type} ${name}${(}${)}${const}${volatile}${throw}${abstract};
+"
+	cpp_def "${comment}${inline}${typeprefix}${type} ${class}::${name}${(}${)}${const}${volatile}${throw}${staticnl}{
+  ${body}}
+"
+	
+	
+	
+	
+      end
+
+      operation 147358 "GetOrCreateLoggerFactory"
+	public explicit_return_type "ILoggerFactory&"
+	nparams 0
+	cpp_decl "    ${comment}${friend}${static}${inline}${virtual}${typeprefix}${type} ${name}${(}${)}${const}${volatile}${throw}${abstract};
+"
+	cpp_def "${comment}${inline}${typeprefix}${type} ${class}::${name}${(}${)}${const}${volatile}${throw}${staticnl}{
+  ${body}}
+"
+	
+	
+	
+	
+      end
+
+      operation 147486 "GetOrCreateLoggerFactory"
+	public explicit_return_type "ILoggerFactory&"
+	nparams 1
+	  param in name "" type class_ref 141214 // LoggerFactoryType
+	cpp_decl "    ${comment}${friend}${static}${inline}${virtual}${typeprefix}${type} ${name}${(}${t0} ${p0}${v0}${)}${const}${volatile}${throw}${abstract};
+"
+	cpp_def "${comment}${inline}${typeprefix}${type} ${class}::${name}${(}${t0} ${p0}${)}${const}${volatile}${throw}${staticnl}{
+  ${body}}
+"
+	
+	
+	
+	
+      end
+
+      attribute 144030 "m_factories"
+	private explicit_type "std::unordered_map<LoggerFactoryType, ILoggerFactory_S>"
+	cpp_decl "    ${comment}${static}${thread_local}${mutable}${volatile}${const}${type} ${name}${value};
+"
+	java_decl ""
+	php_decl ""
+	python_decl ""
+	idl_decl ""
+	mysql_decl ""
+	MysqlColumn
+      end
+
+      classrelation 136990 // <dependency>
+	relation 136990 -_->
+	  a public
+	    cpp default "#include in source"
+	    classrelation_ref 136990 // <dependency>
+	  b parent class_ref 141214 // LoggerFactoryType
+      end
+
+      classrelation 137118 // <dependency>
+	relation 137118 -_->
+	  stereotype "instantiate"
+	  a public
+	    cpp default "#include in source"
+	    classrelation_ref 137118 // <dependency>
+	  b parent class_ref 142366 // ILoggerFactory
+      end
+    end
+  end
+end
